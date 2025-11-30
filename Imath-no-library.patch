@@ -1,0 +1,11 @@
+--- Imath-3.1.12/CMakeLists.txt.orig	2024-09-05 00:40:21.000000000 +0200
++++ Imath-3.1.12/CMakeLists.txt	2025-11-30 09:12:45.005656972 +0100
+@@ -59,7 +59,7 @@ add_subdirectory(config)
+ include(config/LibraryDefine.cmake)
+ 
+ # Source code is in src/Imath
+-add_subdirectory(src/Imath)
++include_directories("/usr/include/Imath")
+ 
+ # Imath_DIR points to the location of ImathConfig.cmake, which tells
+ # downstream projects where to find Imath, via find_package(Imath).
